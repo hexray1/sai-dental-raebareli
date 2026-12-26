@@ -1,0 +1,215 @@
+{
+  "slug": "sai-dental-raebareli",
+  "name": "Sai Dental Clinic",
+  "short_name": "Sai Dental",
+  "brand_mark": "S",
+  "tagline": "Dental Clinic · Ratapur, Raebareli",
+  "city": "Raebareli",
+  "area": "Ratapur, Galla Mandi",
+  "state": "Uttar Pradesh",
+  "pincode": "229001",
+  "address": "Galla Mandi, opposite Women's Care Hospital, Old RTO, Ekta Vihar Colony, Ratapur, Raebareli, Uttar Pradesh 229001",
+  "landmark": "Opposite Women's Care Hospital, near Old RTO, Galla Mandi.",
+  "phone_display": "075659 23192",
+  "phone_tel": "+917565923192",
+  "whatsapp": null,
+  "email": null,
+  "rating": 5.0,
+  "review_count": 517,
+  "five_star_count": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Sai+Dental+Clinic+Ratapur+Raebareli",
+  "maps_embed": null,
+  "site_url": "https://sai-dental-raebareli.vercel.app",
+  "hours": [
+    {
+      "days": "Monday – Thursday",
+      "time": "10:00 AM – 7:00 PM"
+    },
+    {
+      "days": "Friday",
+      "time": "Closed"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "10:00 AM – 7:00 PM"
+    }
+  ],
+  "hours_summary": "10 AM–7 PM · Friday closed",
+  "open_hours": {
+    "0": [
+      [
+        10,
+        19
+      ]
+    ],
+    "1": [
+      [
+        10,
+        19
+      ]
+    ],
+    "2": [
+      [
+        10,
+        19
+      ]
+    ],
+    "3": [
+      [
+        10,
+        19
+      ]
+    ],
+    "4": [
+      [
+        10,
+        19
+      ]
+    ],
+    "6": [
+      [
+        10,
+        19
+      ]
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Aparna Singh",
+    "role": "Dentist, Sai Dental Clinic",
+    "qualifications": "BDS",
+    "bio": [
+      "Dr. Aparna Singh leads Sai Dental Clinic at Ratapur, Raebareli. Patient reviews describe her as kind, polite, calm and highly knowledgeable, with painless root canal treatment explained at every step.",
+      "Reviews also mention affordable charges. Consultation is listed at ₹300 on Justdial — confirm current fees on your call."
+    ],
+    "focus": [
+      "Root Canal Treatment",
+      "Dental Implants",
+      "Braces",
+      "Kids Dental Care",
+      "Cosmetic Dentistry"
+    ]
+  },
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "services_listed": [
+    "dental-implants",
+    "root-canal",
+    "braces-aligners",
+    "cosmetic-smile-design",
+    "kids-dentistry",
+    "cleaning-whitening"
+  ],
+  "facilities": [
+    "Appointments recommended",
+    "On-site parking"
+  ],
+  "consult_fee": "₹300",
+  "accent": {
+    "accent": "#c24a5e",
+    "accent_d": "#9e3749",
+    "accent_soft": "#fae8eb",
+    "ink": "#2b1016",
+    "ink_2": "#401a23",
+    "glow": "rgba(194,74,94,.22)"
+  },
+  "images": {
+    "hero": "6627562.jpg",
+    "about": "6502306.jpg",
+    "doctor": "3845736.jpg",
+    "gallery": [
+      "3845548.jpg",
+      "4269370.jpg",
+      "6627562.jpg",
+      "6502306.jpg",
+      "3845736.jpg",
+      "3845763.jpg",
+      "4269362.jpg",
+      "4687905.jpg"
+    ]
+  },
+  "copy": {
+    "hero_lines": [
+      "Kind, painless dentistry in *Raebareli*",
+      "with Dr. Aparna Singh"
+    ],
+    "hero_sub": "Sai Dental Clinic, Ratapur — rated 5.0 from 517 aggregated reviews. Implants, braces, root canals, kids care and cosmetic dentistry, explained gently in Hindi.",
+    "why_intro": "Why patients trust Sai Dental Clinic",
+    "why_points": [
+      [
+        "A doctor patients praise by name",
+        "Reviews call Dr. Aparna kind, calm, soft-spoken and highly knowledgeable."
+      ],
+      [
+        "Painless RCT",
+        "Root canal and scaling reviews repeatedly say painless, comfortable, well-explained."
+      ],
+      [
+        "Honest, affordable care",
+        "Patients mention minimal, affordable charges; consultation listed at ₹300."
+      ],
+      [
+        "Ratapur landmark",
+        "Galla Mandi, opposite Women's Care Hospital near the Old RTO."
+      ]
+    ],
+    "about_intro": "A Ratapur clinic where patients feel heard.",
+    "about_paras": [
+      "Sai Dental Clinic is at Galla Mandi, opposite Women's Care Hospital near the Old RTO, Ekta Vihar Colony, Ratapur, Raebareli. Its listing highlights tooth implants, braces, root canal treatment, kids dental care and cosmetic dentistry.",
+      "When checked on 26 December 2026, aggregated reviews showed 5.0 from 517 patients (Justdial showed about 798 ratings). Patients travel from Deoria and even return from Delhi for Dr. Aparna Singh's care, according to reviews.",
+      "Consultation is listed at ₹300 on Justdial. Treatment prices are confirmed after examination — call 075659 23192 to book. Note: the clinic is closed on Fridays."
+    ],
+    "doctor_intro": "Dr. Aparna Singh (BDS) is praised for calm, reassuring, painless treatment and clear explanations.",
+    "journey_intro": "Simple, transparent steps from your first visit to a healthy smile.",
+    "reviews_intro": "Real patient words from public reviews of Sai Dental Clinic.",
+    "location_note": "Find us at Galla Mandi, opposite Women's Care Hospital, near Old RTO, Ratapur, Raebareli.",
+    "footer_about": "Sai Dental Clinic, Ratapur, Raebareli — implants, braces, RCT, kids and cosmetic dentistry with Dr. Aparna Singh, rated 5.0 across 517 aggregated reviews (checked 26 Dec 2026).",
+    "cta_title": "Your smile, cared for *gently*",
+    "cta_sub": "Call 075659 23192 to book your ₹300 consultation at Sai Dental Clinic, Ratapur. Closed Fridays — plan your visit Monday to Thursday or the weekend.",
+    "seo_title": "Sai Dental Clinic Raebareli — Dr. Aparna Singh, Implants & RCT | 075659 23192",
+    "seo_desc": "Sai Dental Clinic, Ratapur, Raebareli. Dr. Aparna Singh BDS. 5.0 rated (517 reviews). Implants, braces, painless RCT. Consultation ₹300. Call 075659 23192."
+  },
+  "reviews": [
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "Dr. Aparna is an excellent doctor. She performed my RCT and now my tooth is perfectly fine. She is very caring and professional."
+    },
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Root Canal & Scaling",
+      "text": "Great experience for root canal treatment. Dr. Aparna is highly knowledgeable and handled everything efficiently. Painless and comfortable."
+    },
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "I work in Delhi but still return to her for all my dental concerns. Extremely calm, patient and reassuring."
+    }
+  ],
+  "faqs": [
+    [
+      "Where is Sai Dental Clinic?",
+      "Galla Mandi, opposite Women's Care Hospital, Old RTO, Ekta Vihar Colony, Ratapur, Raebareli 229001."
+    ],
+    [
+      "What are the timings?",
+      "10:00 AM–7:00 PM, closed on Friday, as per public listings."
+    ],
+    [
+      "What is the consultation fee?",
+      "₹300 as listed on Justdial. Please confirm on call."
+    ],
+    [
+      "Which treatments are offered?",
+      "Tooth implants, braces, root canal treatment, kids dental care and cosmetic dentistry are highlighted in the clinic listing."
+    ],
+    [
+      "How do I book?",
+      "Call 075659 23192."
+    ]
+  ]
+}
